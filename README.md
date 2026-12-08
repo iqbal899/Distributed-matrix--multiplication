@@ -71,6 +71,7 @@ Find the IP addresses of the three worker computers:
 
 ```bash
 hostname -I
+ip route get 1.1.1.1
 ```
 
 Update the WORKERS dictionary in master.py with
